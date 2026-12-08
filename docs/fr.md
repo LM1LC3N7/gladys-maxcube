@@ -220,3 +220,5 @@ logiciel MAX!.
   confort / éco, d'appairage ni de suppression d'appareils depuis Gladys.
 - Les boutons poussoirs (Eco Switch) ne sont pas publiés.
 - Jamais testée avec un vrai Cube.
+
+eQ-3 et son logo sont des marques d'eQ-3 AG.

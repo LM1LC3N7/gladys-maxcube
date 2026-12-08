@@ -93,3 +93,5 @@ The `/data` store, the states budget, the structure of the app, the handler
 wiring, the retry policy, the command checks, the clock model and the bounded
 TCP line reading follow integrations of the same author, under the Apache
 License 2.0 of this repository.
+
+eQ-3 and its logo are trademarks of eQ-3 AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by eQ-3 AG.

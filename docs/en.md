@@ -206,3 +206,5 @@ software.
   pairing or removal of devices from Gladys.
 - Push buttons (Eco Switch) are not published.
 - Never tested with a real Cube.
+
+eQ-3 and its logo are trademarks of eQ-3 AG.

@@ -90,3 +90,5 @@ a real Cube or the Internet.
   and [gladys-iskra](https://github.com/LM1LC3N7/gladys-iskra) by the same author.
 
 Licensed under the Apache License 2.0 (see [LICENSE](LICENSE)).
+
+eQ-3 and its logo are trademarks of eQ-3 AG.

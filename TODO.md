@@ -198,3 +198,4 @@ up to date at the end of every milestone.
 - **Gladys 5.1.0 minimum**: `categories`, the thermostat mode / operating
   state types and `text` features are older than that; no `keywords` /
   `countries` yet (they would need 5.3.0, released on 2026-10-25).
+- 2026-12-08 — Logo: permitted; header logo of https://www.eq-3.com (assets/images/0/logo_eq3-2d625963.png, 2x of the header, saved as is); no trademark or logo rule on the legal notice page; holder read on https://www.eq-3.com/contact/legal-notice.html: eQ-3 AG.
